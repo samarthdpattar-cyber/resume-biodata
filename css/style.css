@@ -1,0 +1,291 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+}
+.navbar {
+    background: #14213d;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.logo {
+    color: #fca311;
+}
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+.navbar a:hover,
+.navbar a.active {
+    color: #fca311;
+}
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+.hero-content {
+    max-width: 700px;
+}
+.welcome {
+    color: #fca311;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+.hero h1 span {
+    color: #fca311;
+}
+.hero h3 {
+    color: #14213d;
+    margin-bottom: 20px;
+}
+.hero p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+.btn {
+    display: inline-block;
+    background: #14213d;
+    color: white;
+    padding: 13px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 5px;
+}
+.btn:hover {
+    background: #fca311;
+    color: #14213d;
+}
+.secondary {
+    background: #fca311;
+    color: #14213d;
+}
+footer {
+    background: #14213d;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+@media (max-width: 700px) {
+    .navbar {
+        justify-content: center;
+        gap: 15px;
+    }
+    .navbar ul {
+        justify-content: center;
+    }
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+.page-section {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 30px;
+    min-height: 65vh;
+}
+.page-section h1 {
+    color: #14213d;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+.page-section h2 {
+    color: #fca311;
+    margin: 20px 0 10px;
+}
+.page-section p {
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+.card {
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    border-left: 5px solid #fca311;
+}
+/* ==================================
+   RESUME PAGE STYLING
+================================== */
+.resume {
+    padding: 40px 5%;
+    background: #f1f5f9;
+}
+.resume .resume-container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+.resume .resume-header {
+    text-align: center;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #2563eb;
+}
+.resume .resume-header h1 {
+    color: #172554;
+    font-size: 34px;
+}
+.resume .resume-header h3 {
+    color: #2563eb;
+    margin: 8px 0;
+}
+.resume .resume-section {
+    margin-bottom: 25px;
+}
+.resume .resume-section h2 {
+    color: #172554;
+    font-size: 21px;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+.resume .resume-section p {
+    line-height: 1.7;
+    font-size: 15px;
+}
+/* Education Table */
+.resume .table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+.resume .education-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid #172554;
+    margin-top: 15px;
+}
+.resume .education-table th,
+.resume .education-table td {
+    border: 1px solid #172554;
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+}
+.resume .education-table th {
+    background: #2563eb;
+    color: white;
+}
+.resume .education-table tbody tr:nth-child(even) {
+    background: #eff6ff;
+}
+.resume .resume-list {
+    padding-left: 25px;
+}
+.resume .resume-list li {
+    margin-bottom: 8px;
+}
+.resume .project-item {
+    margin-bottom: 18px;
+}
+.resume .project-item h3 {
+    color: #2563eb;
+    margin-bottom: 5px;
+}
+.resume .declaration-details {
+    margin-top: 20px;
+}
+.resume .resume-actions {
+    text-align: center;
+    margin-top: 30px;
+}
+.resume .btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+.resume .btn:hover {
+    background: #172554;
+}
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .resume .resume-container {
+        padding: 18px;
+    }
+    .resume .education-table th,
+    .resume .education-table td {
+        padding: 8px;
+        font-size: 12px;
+    }
+}
+/* ==================================
+   RESUME PRINT SETTINGS
+================================== */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    .resume,
+    .resume * {
+        visibility: visible;
+    }
+    .resume {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        padding: 0 !important;
+        margin: 0 !important;
+        background: white !important;
+    }
+    .resume .resume-container {
+        width: 100%;
+        max-width: 100%;
+        padding: 10px;
+        margin: 0;
+        box-shadow: none;
+        border-radius: 0;
+    }
+    .resume .resume-actions {
+        display: none !important;
+    }
+    .resume .education-table {
+        border-collapse: collapse !important;
+    }
+    .resume .education-table th,
+    .resume .education-table td {
+        border: 1px solid black !important;
+        color: black !important;
+    }
+    .resume .education-table th {
+        background: #ddd !important;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+    @page {
+        size: A4;
+        margin: 15mm;
+    }
+}
